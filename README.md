@@ -19,5 +19,5 @@ This project demonstrates how to use Python for geolocation data visualization. 
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-username/geolocation-visualisation.git
+   git clone https://github.com/Oizys13/Geolocation-Visualisation-With-Python.git
    cd geolocation-visualisation
